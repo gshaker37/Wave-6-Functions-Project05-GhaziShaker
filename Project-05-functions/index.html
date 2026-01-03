@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project-05 — Study Session Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+        <h1>Study Session Planner</h1>
+        <section class="card">
+          <label class="field">
+            <span>Subject</span>
+            <input type="text" id="subjectInput" placeholder="e.g. JavaScript, Math, English">
+          </label>
+          <label class="field">
+            <span>Minutes available</span>
+            <input type="number" id="minutesInput" placeholder="e.g. 45" min="10">
+          </label>
+          <label class="field">
+            <span>Difficulty</span>
+            <select id="difficultySelect">
+              <option value="easy">Easy 😌</option>
+              <option value="medium">Medium 😬</option>
+              <option value="hard">Hard 😵‍💫</option>
+            </select>
+          </label>
+          <button id="buildPlanBtn"></button>
+        </section>
+        <p class="subtitle">Use JavaScript functions to build a focused study plan based on your time and difficulty.</p>
+        <section class="output-card">
+          <h2>📝 Your Study Plan</h2>
+          <pre id="planOutput">Fill in the form and click the button to see your plan.</pre>
+        </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+  <html>
